@@ -31,7 +31,7 @@ CalculRouter.route("/produit").post((req, res) => {
   res.json(success("le produit de " + nb1 + " et " + nb2 + " est:" + r));
 });
 app.get("/", (req, res) => {
-  res.json({ ok: true });
+  res.json({ ok: "Good Job" });
 });
 
 app.use("/api/v1/calculs", CalculRouter);
